@@ -5,7 +5,7 @@
 ## インストール
 
 ダウンロードしたZipファイルのプロパティからブロックを解除しておきます。  
-![unblock](https://raw.githubusercontent.com/xtuaok/ACT_EnmityPlugin/master/unblock.png)
+![unblock](wiki/images/unblock.png)
 
 OverlayPlugin をインストールしたフォルダに `addons` というフォルダを作り、`EnmityOverlay.dll` を入れます。   
 `ja-JP` の中身は `OverlayPlugin` の `ja-JP` フォルダにコピーします。  
@@ -24,12 +24,12 @@ C:\Program Files\Advanced Combat Tracker\OverlayPlugin\
 ```
 
 単純には配布されているZipの中身をそのままOverlayPluginのフォルダにコピーするだけでよいことになります。  
-![unblock](https://raw.githubusercontent.com/xtuaok/ACT_EnmityPlugin/master/foldercopy.png)
+![unblock](wiki/images/foldercopy.png)
 
 ## 使い方
 
 OverlayPluginの設定で新しいオーバーレイとして`Enmity`タイプのオーバーレイを追加してください。  
-![install](https://raw.githubusercontent.com/xtuaok/ACT_EnmityPlugin/master/install.png)
+![install](wiki/images/install.png)
 
 その他設定は miniparse や spelltimer オーバーレイとほぼ変わりません。  
 
